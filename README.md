@@ -1,102 +1,63 @@
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" alt="Coding gif" />
-</p>
-<h1 align="center">👋 Olá! Eu sou o Cleiton Keliton</h1>
+# Cleiton Keliton
 
-<p align="center">
-🎓 Estudante de Engenharia de Software • 💻 Desenvolvedor Back-end
-</p>
+**Desenvolvedor .NET full stack** · C# · ASP.NET Core · React · Recife-PE
 
----
+Na ETI Soluções, desenvolvo em .NET 10 uma plataforma interna usada por uma equipe de 21 pessoas, que automatizou a passagem de plantão, antes feita por WhatsApp, e padronizou as bases de conhecimento. Como freelancer, já entreguei sites para 6 clientes. Antes, foram 6 anos no Exército Brasileiro, com suporte técnico e automações em Java.
 
-## 🚀 Tecnologias que utilizo
+[Portfólio](https://cleitonkeliton.github.io) · [LinkedIn](https://www.linkedin.com/in/cleiton-keliton/) · [Currículo em PDF](https://cleitonkeliton.github.io/curriculo-cleiton-keliton.pdf) · [cleitonkeliton.s@gmail.com](mailto:cleitonkeliton.s@gmail.com)
 
-- **Back-end:** Java | Spring Boot | JPA | Python  
-- **Mensageria:** Apache Kafka  
-- **Bancos de Dados:** PostgreSQL | MySQL | SQLite  
-- **Front-end:** Vue.js | HTML5 | CSS3 | JavaScript  
-- **Outros:** Git | GitHub | Linux (Fedora) | Metodologias Ágeis (Scrum, Kanban) | Maven
+## Projetos em destaque
 
----
+### Base de conhecimento CSTIC
+`C#` `ASP.NET Core 10` `Razor Pages` `Entity Framework Core` `SQLite` `Docker`
 
-## 💼 Projetos em destaque
+Aplicação web em que técnicos escrevem Procedimentos Operacionais Padrão (POPs) e os enviam para validação do administrador. Numeração e versão são automáticas, o histórico de versões fica guardado e o documento final é gerado em Word (.docx) no modelo oficial. Novos cadastros só são ativados depois da aprovação de um administrador.
 
-### 🔧 Sistema de Oficina Mecânica
-> API RESTful com cadastro e gerenciamento de veículos, serviços e ordens de serviço.  
-Tecnologias: Spring Boot, JPA, PostgreSQL
+[Ver código](https://github.com/cleitonkeliton/Testes/tree/main/cstic-base-conhecimento)
 
-[🔗 Repositório](https://github.com/cleitonkeliton/oficina-mecanica)
+### Oficina Mecânica
+`Java 21` `Spring Boot` `Spring Security` `Spring Data JPA` `Thymeleaf` `MySQL` `JUnit`
 
----
+Sistema web com quatro áreas: site público, administração, recepção e área do cliente, onde o dono do carro acompanha a situação do serviço, o orçamento e a previsão de entrega. Senhas com BCrypt, proteção CSRF, permissões por perfil, bloqueio de login após 5 senhas erradas e trava da ordem de serviço contra edição simultânea. Testes automatizados cobrem as regras de negócio e o controle de acesso.
 
-### 📊 Análise de Opiniões
-> Classificação de sentimentos em opiniões usando aprendizado de máquina.  
-Tecnologias: Python, Pandas, Scikit-learn
+[Ver código](https://github.com/cleitonkeliton/oficina-mecanica)
 
-[🔗 Repositório](https://github.com/cleitonkeliton/analise-opinioes)
+### Auditoria de computadores
+`JavaScript` `Capacitor` `Android` `Google ML Kit` `Google Apps Script` `GitHub Actions`
 
----
+App Android que lê pela câmera o código de barras do tombamento e registra cada computador numa planilha do Google Sheets. Funciona sem internet, sincroniza quando a conexão volta e guarda quem fez cada registro, para várias pessoas trabalharem na mesma planilha. A cada push, o GitHub Actions gera o APK e o publica em Releases.
 
-### 📦 Gerenciador de Estoque em Python
-> Aplicação CLI para controle de produtos com gravação em banco SQLite.  
-Tecnologias: Python, SQLite
+[Ver código](https://github.com/cleitonkeliton/auditoria)
 
-[🔗 Repositório](https://github.com/cleitonkeliton/controle-estoque-py)
+### ValDev
+`HTML` `CSS` `JavaScript`
 
----
+Site da ValDev, marca com que desenvolvo sites e sistemas como freelancer. Tem tema claro e escuro, layout responsivo, formulário de contato, política de privacidade (LGPD) e sitemap para o Google.
 
-## 🔄 Experiência com Kafka
+[Site no ar](https://valdev.com.br) · [Ver código](https://github.com/valdev-tech/valdev-tech.github.io)
 
-- Produção e consumo de mensagens com Apache Kafka  
-- Integração com Spring Boot (spring-kafka)  
-- Criação de tópicos e simulação de ambientes distribuídos  
-- Processamento assíncrono e comunicação entre microsserviços
+## Experiência
 
----
+- **Técnico N2 Pleno (desenvolvimento .NET e auditoria)** · ETI Soluções · abr/2026 – atual\
+  Plataforma interna em ASP.NET Core (.NET 10), Entity Framework Core, MySQL, React e Docker, com perfis de acesso por cargo e testes unitários com NUnit.
+- **Desenvolvedor .NET** · Freelancer (PJ) · jun/2026 – atual\
+  E-commerces em ASP.NET Core para lojas de roupas e barbearias, com carrinho, pagamento e gestão de estoque. Sites entregues para 6 clientes, com deploy em Render, HostGator e KingHost.
+- **Sargento (suporte técnico e desenvolvimento)** · Exército Brasileiro · mar/2019 – fev/2025\
+  Suporte técnico em equipe de 4 pessoas para um batalhão de 1.200 militares e cerca de 350 computadores. Por 2 anos, automatizei em Java tarefas antes manuais, como a escala de serviço.
 
-## 💻 Experiência com Vue.js
+## Formação
 
-- Criação de componentes reativos  
-- Integração com APIs RESTful  
-- Consumo de dados e exibição dinâmica  
-- Organização de rotas e estados com Vue Router e Vuex (básico)
+- **Engenharia de Software** · Gran Faculdade · conclusão prevista em 2029
+- **Oracle Next Education (ONE)** · Oracle + Alura · jul/2025 – fev/2026
+
+## Tecnologias
+
+- **Back-end:** C#, .NET 10, ASP.NET Core, Entity Framework Core, APIs REST, Java, Spring Boot, Python
+- **Front-end:** React, JavaScript, HTML, CSS
+- **Banco de dados:** MySQL, SQL Server, PostgreSQL
+- **Testes:** NUnit, JUnit
+- **Ferramentas:** Git, GitHub, Docker, metodologias ágeis
 
 ---
 
-## 🧠 Conhecimentos em Banco de Dados
-
-- Modelagem relacional e scripts SQL  
-- Integração com JPA e Hibernate  
-- Consultas complexas com PostgreSQL e MySQL  
-- Administração e uso de bancos de dados em ambiente Linux
-
----
-
-## 💡 Soft Skills
-
-- Comunicação clara e objetiva  
-- Trabalho em equipe  
-- Proatividade e curiosidade para aprender  
-- Organização e foco em resultados
-
----
-
-## 📈 GitHub Stats & Linguagens mais usadas
-
-![Cleiton's GitHub stats](https://github-readme-stats.vercel.app/api?username=cleitonkeliton&show_icons=true&theme=radical)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=cleitonkeliton&layout=compact&theme=radical)](https://github.com/cleitonkeliton)
-
----
-
-## 📬 Entre em contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/cleiton-keliton-b88b2b315/)  
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:cleitonkeliton@gmail.com)  
-✉️ cleitonkeliton@gmail.com
-
----
-
-<p align="center">
-  ⏳ Nada pode parar a inexorável marcha do tempo.
-</p>
+Tem uma vaga ou um projeto? Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/cleiton-keliton/) ou por [e-mail](mailto:cleitonkeliton.s@gmail.com).
